@@ -2,3 +2,15 @@ Brand icons from devicon v2.16.0 (MIT, see LICENSE-devicon.txt)
 and simple-icons v13.21.0 (CC0-1.0, see LICENSE-simple-icons.md).
 All product names, logos and brands are property of their respective owners and are used
 here only to identify the technologies listed.
+
+Organisation logos under orgs/ (full colour, unmodified, stored locally):
+- airindia.svg: Air India symbol, simple-icons v13.21.0 (CC0-1.0), filled in Air India red; the full wordmark (Wikimedia Commons File:Air_India_2023.svg) is illegibly small at tile size
+- reliance.svg: Reliance Industries logo, Wikimedia Commons / en.wikipedia File:Reliance_Industries.svg
+- iitbombay.svg: IIT Bombay emblem, en.wikipedia File:Indian_Institute_of_Technology_Bombay_Logo.svg
+  (reused for the Institute-level rows: Teaching Assistant, SARC, Maths & Physics Club, Hostel 2 and Institute Cultural Council)
+- nyx.webp: NYX app icon, from https://nyx.today/us/favicon-lg.png (resized to 128px)
+- hostel2.webp, feynn.webp, xequence.webp, culturals.webp: logos supplied by the site owner (Hostel 2 'The Wild Ones', Feynn Labs, Xequence AI, IIT Bombay Institute Cultural Council); converted to WebP and trimmed.
+  xequence.webp is cropped from a partial source image (Q emblem only); culturals.webp is upscaled 2x from a ~90px source.
+All names and logos are trademarks or property of their respective owners and are used here only to identify
+the organisations named in the Experience section. Rows without a verified logo use a neutral initials badge;
+to replace one, add the file under orgs/ and set `logo` on the row in src/content/experience.js.
